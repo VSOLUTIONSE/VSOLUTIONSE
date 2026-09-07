@@ -1,24 +1,16 @@
-## 👋 Hi, I'm Favour Emmanuel
-I'm an ardent Learner and passionate Frontend Developer who enjoys solving real-world problems through clean, efficient, and user-focused code.
+## Hi, I'm Favour Emmanuel
 
+I'm a Frontend Developer who enjoys solving real-world problems through clean, efficient, and user-focused code.
 
+## About Me
 
+* Love tackling challenges and crafting elegant solutions
+* AI Enthusiast with a growing interest in intelligent, user-adaptive interfaces
+* Currently exploring frontend design systems and AI-powered architecture to build intuitive next-generation products
+* Open to contributions and collaboration on Frontend Development, Open Source, and impactful business-focused projects for startups and high-value brands
+* Always exploring new technologies and best practices to level up and deliver real value
 
-🚀 About Me
-
-🔧 Love tackling challenges and crafting elegant solutions
-
-🤖 AI Enthusiast with a growing interest in intelligent, user-adaptive interfaces
-
-🛠️ Currently diving into React Native and Appwrite architecture to build intuitive, full-stack mobile/web apps — solo and hands-on
-
-🌍 Open to contributions and collaboration on Frontend Development, Open Source, and impactful Business focused Projects for startups and high value brands
-
-📚 Always exploring new technologies and best practices to level up and deliver real value
-
-
-
-### Feel Free to Contact me.....
+### Feel Free to Contact Me
 
 <p align="center">
 	<a href="https://github.com/VSOLUTIONSE">
@@ -32,17 +24,15 @@ I'm an ardent Learner and passionate Frontend Developer who enjoys solving real-
 	</a>
 </p>
 
-
-### Stack/Languages....
+### Stack / Languages
 
 <p align="center">
 	<img width="10%" style="padding:5px" src="https://img.icons8.com/fluency/144/nextjs.png" alt="Next.js Icon"/>
-	<img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/000000/python.png"/>
-<img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/javascript.png" alt="JavaScript Icon"/>
-        <img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/tailwindcss.png" alt="Tailwind CSS Icon"/>
-
+	<img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/000000/python.png" alt="Python Icon"/>
+	<img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/javascript.png" alt="JavaScript Icon"/>
+	<img width="10%" style="padding:5px" src="https://img.icons8.com/color/144/tailwindcss.png" alt="Tailwind CSS Icon"/>
 </p>
 
-#### Profile views counter
-![Visitor Count](https://profile-counter.glitch.me/{imakash3011}/count.svg)
+#### Profile Views Counter
 
+![Visitor Count](https://profile-counter.glitch.me/{imakash3011}/count.svg)
