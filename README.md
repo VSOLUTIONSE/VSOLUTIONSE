@@ -1,6 +1,6 @@
 ## Hi, I'm Favour Emmanuel
 
-I'm a Frontend Developer who enjoys solving real-world problems through clean, efficient, and user-focused code.
+I'm a Software Engineer who enjoys solving real-world problems through clean, efficient, and user-focused code.
 
 ## About Me
 
